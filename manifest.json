@@ -1,0 +1,18 @@
+{
+  "name": "Календарь Бюджет",
+  "short_name": "Бюджет",
+  "description": "Личный финансовый календарь с прогнозом остатка",
+  "start_url": "/XEB/",
+  "scope": "/XEB/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
